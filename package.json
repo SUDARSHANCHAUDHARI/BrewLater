@@ -7,5 +7,5 @@
     "check": "node --check script.js && node --test",
     "test": "node --test"
   },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }
